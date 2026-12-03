@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import sys
 from urllib import error, request
 
@@ -14,6 +15,8 @@ END = "<!-- REPOS-PUBLICOS:END -->"
 EXCLUDE = {"iammatheuszn"}
 SORT = (os.environ.get("SORT") or "created").strip().lower()
 UA = "iammatheuszn-profile-readme"
+MOJIBAKE = re.compile(r"[\u00c2-\u00f4][\u0080-\u00bf]")
+ALLOW_MOJIBAKE = "--allow-mojibake" in sys.argv or os.environ.get("ALLOW_MOJIBAKE") == "1"
 
 
 def api(path):
@@ -73,11 +76,35 @@ def chave(par):
     return par[1].get("created_at") or ""
 
 
-def bloco():
-    repos = repos_publicos()
+def mojibake(texto):
+    achados = []
+    for m in MOJIBAKE.finditer(texto):
+        par = m.group(0)
+        try:
+            if len(par.encode("latin-1").decode("utf-8")) != 1:
+                continue
+        except (UnicodeEncodeError, UnicodeDecodeError):
+            continue
+        achados.append(par)
+    return achados
+
+
+def conferir(texto, origem):
+    if ALLOW_MOJIBAKE:
+        return
+    achados = mojibake(texto)
+    if not achados:
+        return
+    amostra = ", ".join(sorted(set(achados))[:6])
+    raise SystemExit(
+        f"abortado: {origem} tem {len(achados)} sequencia(s) de mojibake "
+        f"(ex: {amostra}). O arquivo precisa estar em UTF-8. "
+        "Nada foi gravado. Use --allow-mojibake se for proposital."
+    )
+
+
+def bloco(repos):
     ordenados = sorted(((r["name"], r) for r in repos), key=chave)
-    if SORT != "name":
-        ordenados = ordenados
     linhas = []
     for nome, repo in ordenados:
         linhas.append(
@@ -87,18 +114,32 @@ def bloco():
 
 
 def main() -> int:
-    with open(README, "r", encoding="utf-8") as fh:
-        texto = fh.read()
+    try:
+        with open(README, "rb") as fh:
+            cru = fh.read()
+    except OSError as exc:
+        raise SystemExit(f"erro ao ler {README}: {exc}")
+    try:
+        texto = cru.decode("utf-8-sig")
+    except UnicodeDecodeError as exc:
+        raise SystemExit(f"abortado: {README} nao e UTF-8 valido ({exc}). Nada foi gravado.")
+
     if START not in texto or END not in texto:
         raise SystemExit(f"marcadores ausentes em {README}: {START} / {END}")
+
+    conferir(texto, README)
+    novo_bloco = bloco(repos_publicos())
+    conferir(novo_bloco, "bloco gerado")
+
     inicio = texto.index(START)
     fim = texto.index(END) + len(END)
-    novo = texto[:inicio] + bloco() + texto[fim:]
+    novo = texto[:inicio] + novo_bloco + texto[fim:]
+
     if novo == texto:
         print("README ja esta atualizado.")
         return 0
     if "--dry-run" in sys.argv:
-        print(novo[inicio:fim] if False else bloco())
+        print(novo_bloco)
         return 0
     with open(README, "w", encoding="utf-8", newline="\n") as fh:
         fh.write(novo)
