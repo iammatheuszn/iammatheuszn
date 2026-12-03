@@ -32,6 +32,7 @@ Atuo desde 2023. Gosto de entrega completa: escopo claro, log, tratamento de err
 ## repos públicos
 
 - [last-training](https://github.com/iammatheuszn/last-training) — JavaScript
+- [DiscordJS-V14-Template](https://github.com/iammatheuszn/DiscordJS-V14-Template) — JavaScript
 
 Portfólio completo em repositório privado. Me chama e eu mostro.
 
