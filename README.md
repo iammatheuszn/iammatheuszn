@@ -6,7 +6,7 @@
 
 código limpo, interface afiada, sistema que roda de verdade.
 
-[Portfólio](https://iammatheuszn.vercel.app) · [GitHub](https://github.com/iammatheuszn)
+[Portfólio](https://iammatheuszn.vercel.app) · [Instagram](https://www.instagram.com/iammatheuszn) · [GitHub](https://github.com/iammatheuszn)
 
 </div>
 
@@ -23,7 +23,7 @@ Atuo desde 2023. Gosto de entrega completa: escopo claro, log, tratamento de err
 ## projetos em destaque
 
 - **[DiscordJS-V14-2FA-Bot](https://github.com/iammatheuszn/DiscordJS-V14-2FA-Bot)** — Bot de 2FA (TOTP) para Discord, com painel administrativo, códigos efêmeros e emojis personalizados. `Node.js · Discord.js v14`
-- **[Last Training](https://github.com/iammatheuszn/last-training)** — Aim trainer desktop para Windows, com Electron, React, TypeScript e SQLite. `Electron · React · TypeScript`
+- **[Discord-Soundboard-Cloner](https://github.com/iammatheuszn/Discord-Soundboard-Cloner)** — Ferramenta em Python que baixa o soundboard de um servidor e empacota os sons em `.zip`. `Python`
 - **[DiscordJS-V14-Template](https://github.com/iammatheuszn/DiscordJS-V14-Template)** — Template base para bots Discord, com comandos, eventos e respostas em Components V2. `Node.js · Discord.js v14`
 - **[Discord Emoji & Sticker Cloner](https://github.com/iammatheuszn/Discord-Emoji-Sticker-Cloner)** — Ferramenta em Python que baixa emojis e stickers de um servidor e empacota tudo em `.zip`. `Python`
 
@@ -39,6 +39,7 @@ Atuo desde 2023. Gosto de entrega completa: escopo claro, log, tratamento de err
 ![HTML](https://img.shields.io/badge/HTML-000000?style=for-the-badge&logo=html5&logoColor=white&labelColor=111111)
 ![CSS](https://img.shields.io/badge/CSS-000000?style=for-the-badge&logo=css&logoColor=white&labelColor=111111)
 ![Tailwind](https://img.shields.io/badge/Tailwind-000000?style=for-the-badge&logo=tailwindcss&logoColor=white&labelColor=111111)
+![Vite](https://img.shields.io/badge/Vite-000000?style=for-the-badge&logo=vite&logoColor=white&labelColor=111111)
 
 **backend & dados**
 
@@ -48,16 +49,20 @@ Atuo desde 2023. Gosto de entrega completa: escopo claro, log, tratamento de err
 ![MySQL](https://img.shields.io/badge/MySQL-000000?style=for-the-badge&logo=mysql&logoColor=white&labelColor=111111)
 ![MongoDB](https://img.shields.io/badge/MongoDB-000000?style=for-the-badge&logo=mongodb&logoColor=white&labelColor=111111)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-000000?style=for-the-badge&logo=postgresql&logoColor=white&labelColor=111111)
+![SQLite](https://img.shields.io/badge/SQLite-000000?style=for-the-badge&logo=sqlite&logoColor=white&labelColor=111111)
 
-**bots & integrações**
+**bots & desktop**
 
 ![Discord](https://img.shields.io/badge/Discord-000000?style=for-the-badge&logo=discord&logoColor=white&labelColor=111111)
 ![Telegram](https://img.shields.io/badge/Telegram-000000?style=for-the-badge&logo=telegram&logoColor=white&labelColor=111111)
+![Electron](https://img.shields.io/badge/Electron-000000?style=for-the-badge&logo=electron&logoColor=white&labelColor=111111)
 
 **ferramentas**
 
 ![Git](https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=white&labelColor=111111)
 ![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white&labelColor=111111)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-000000?style=for-the-badge&logo=githubactions&logoColor=white&labelColor=111111)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white&labelColor=111111)
 
 ## repos públicos
 
@@ -73,4 +78,4 @@ Portfólio: [iammatheuszn.vercel.app](https://iammatheuszn.vercel.app)
 
 ---
 
-**contato:** [portfólio](https://iammatheuszn.vercel.app) · [github.com/iammatheuszn](https://github.com/iammatheuszn)
+**contato:** [portfólio](https://iammatheuszn.vercel.app) · [instagram](https://www.instagram.com/iammatheuszn) · [github.com/iammatheuszn](https://github.com/iammatheuszn)
