@@ -6,7 +6,7 @@
 
 código limpo, interface afiada, sistema que roda de verdade.
 
-[GitHub](https://github.com/iammatheuszn)
+[Portfólio](https://iammatheuszn.vercel.app) · [GitHub](https://github.com/iammatheuszn)
 
 </div>
 
@@ -20,22 +20,42 @@ código limpo, interface afiada, sistema que roda de verdade.
 
 Atuo desde 2023. Gosto de entrega completa: escopo claro, log, tratamento de erro e manual do que foi feito.
 
+## projetos em destaque
+
+- **[DiscordJS-V14-2FA-Bot](https://github.com/iammatheuszn/DiscordJS-V14-2FA-Bot)** — Bot de 2FA (TOTP) para Discord, com painel administrativo, códigos efêmeros e emojis personalizados. `Node.js · Discord.js v14`
+- **[Last Training](https://github.com/iammatheuszn/last-training)** — Aim trainer desktop para Windows, com Electron, React, TypeScript e SQLite. `Electron · React · TypeScript`
+- **[DiscordJS-V14-Template](https://github.com/iammatheuszn/DiscordJS-V14-Template)** — Template base para bots Discord, com comandos, eventos e respostas em Components V2. `Node.js · Discord.js v14`
+- **[Discord Emoji & Sticker Cloner](https://github.com/iammatheuszn/Discord-Emoji-Sticker-Cloner)** — Ferramenta em Python que baixa emojis e stickers de um servidor e empacota tudo em `.zip`. `Python`
+
+[ver todos os projetos](https://github.com/iammatheuszn?tab=repositories)
+
 ## stack
+
+**frontend**
 
 ![JavaScript](https://img.shields.io/badge/JS-000000?style=for-the-badge&logo=javascript&logoColor=white&labelColor=111111)
 ![TypeScript](https://img.shields.io/badge/TS-000000?style=for-the-badge&logo=typescript&logoColor=white&labelColor=111111)
-![Python](https://img.shields.io/badge/PY-000000?style=for-the-badge&logo=python&logoColor=white&labelColor=111111)
 ![React](https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=white&labelColor=111111)
-![Node.js](https://img.shields.io/badge/Node-000000?style=for-the-badge&logo=node.js&logoColor=white&labelColor=111111)
-![MySQL](https://img.shields.io/badge/MySQL-000000?style=for-the-badge&logo=mysql&logoColor=white&labelColor=111111)
 ![HTML](https://img.shields.io/badge/HTML-000000?style=for-the-badge&logo=html5&logoColor=white&labelColor=111111)
 ![CSS](https://img.shields.io/badge/CSS-000000?style=for-the-badge&logo=css&logoColor=white&labelColor=111111)
 ![Tailwind](https://img.shields.io/badge/Tailwind-000000?style=for-the-badge&logo=tailwindcss&logoColor=white&labelColor=111111)
+
+**backend & dados**
+
+![Node.js](https://img.shields.io/badge/Node-000000?style=for-the-badge&logo=node.js&logoColor=white&labelColor=111111)
+![Python](https://img.shields.io/badge/PY-000000?style=for-the-badge&logo=python&logoColor=white&labelColor=111111)
 ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white&labelColor=111111)
-![Discord](https://img.shields.io/badge/Discord-000000?style=for-the-badge&logo=discord&logoColor=white&labelColor=111111)
-![Telegram](https://img.shields.io/badge/Telegram-000000?style=for-the-badge&logo=telegram&logoColor=white&labelColor=111111)
+![MySQL](https://img.shields.io/badge/MySQL-000000?style=for-the-badge&logo=mysql&logoColor=white&labelColor=111111)
 ![MongoDB](https://img.shields.io/badge/MongoDB-000000?style=for-the-badge&logo=mongodb&logoColor=white&labelColor=111111)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-000000?style=for-the-badge&logo=postgresql&logoColor=white&labelColor=111111)
+
+**bots & integrações**
+
+![Discord](https://img.shields.io/badge/Discord-000000?style=for-the-badge&logo=discord&logoColor=white&labelColor=111111)
+![Telegram](https://img.shields.io/badge/Telegram-000000?style=for-the-badge&logo=telegram&logoColor=white&labelColor=111111)
+
+**ferramentas**
+
 ![Git](https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=white&labelColor=111111)
 ![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white&labelColor=111111)
 
@@ -49,8 +69,8 @@ Atuo desde 2023. Gosto de entrega completa: escopo claro, log, tratamento de err
 - [DiscordJS-V14-2FA-Bot](https://github.com/iammatheuszn/DiscordJS-V14-2FA-Bot) — JavaScript
 <!-- REPOS-PUBLICOS:END -->
 
-Portfólio completo em repositório privado. Me chama e eu mostro.
+Portfólio: [iammatheuszn.vercel.app](https://iammatheuszn.vercel.app)
 
 ---
 
-**contato:** [github.com/iammatheuszn](https://github.com/iammatheuszn)
+**contato:** [portfólio](https://iammatheuszn.vercel.app) · [github.com/iammatheuszn](https://github.com/iammatheuszn)
