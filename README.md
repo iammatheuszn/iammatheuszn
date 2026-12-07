@@ -36,6 +36,7 @@ Atuo desde 2023. Gosto de entrega completa: escopo claro, log, tratamento de err
 ![JavaScript](https://img.shields.io/badge/JS-000000?style=for-the-badge&logo=javascript&logoColor=white&labelColor=111111)
 ![TypeScript](https://img.shields.io/badge/TS-000000?style=for-the-badge&logo=typescript&logoColor=white&labelColor=111111)
 ![React](https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=white&labelColor=111111)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white&labelColor=111111)
 ![HTML](https://img.shields.io/badge/HTML-000000?style=for-the-badge&logo=html5&logoColor=white&labelColor=111111)
 ![CSS](https://img.shields.io/badge/CSS-000000?style=for-the-badge&logo=css&logoColor=white&labelColor=111111)
 ![Tailwind](https://img.shields.io/badge/Tailwind-000000?style=for-the-badge&logo=tailwindcss&logoColor=white&labelColor=111111)
@@ -45,11 +46,14 @@ Atuo desde 2023. Gosto de entrega completa: escopo claro, log, tratamento de err
 
 ![Node.js](https://img.shields.io/badge/Node-000000?style=for-the-badge&logo=node.js&logoColor=white&labelColor=111111)
 ![Python](https://img.shields.io/badge/PY-000000?style=for-the-badge&logo=python&logoColor=white&labelColor=111111)
+![FastAPI](https://img.shields.io/badge/FastAPI-000000?style=for-the-badge&logo=fastapi&logoColor=white&labelColor=111111)
 ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white&labelColor=111111)
 ![MySQL](https://img.shields.io/badge/MySQL-000000?style=for-the-badge&logo=mysql&logoColor=white&labelColor=111111)
 ![MongoDB](https://img.shields.io/badge/MongoDB-000000?style=for-the-badge&logo=mongodb&logoColor=white&labelColor=111111)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-000000?style=for-the-badge&logo=postgresql&logoColor=white&labelColor=111111)
 ![SQLite](https://img.shields.io/badge/SQLite-000000?style=for-the-badge&logo=sqlite&logoColor=white&labelColor=111111)
+![Prisma](https://img.shields.io/badge/Prisma-000000?style=for-the-badge&logo=prisma&logoColor=white&labelColor=111111)
+![Supabase](https://img.shields.io/badge/Supabase-000000?style=for-the-badge&logo=supabase&logoColor=white&labelColor=111111)
 
 **bots & desktop**
 
