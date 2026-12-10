@@ -76,6 +76,7 @@ Atuo desde 2023. Gosto de entrega completa: escopo claro, log, tratamento de err
 - [Discord-Emoji-Sticker-Cloner](https://github.com/iammatheuszn/Discord-Emoji-Sticker-Cloner) — Python
 - [Discord-Soundboard-Cloner](https://github.com/iammatheuszn/Discord-Soundboard-Cloner) — Python
 - [DiscordJS-V14-2FA-Bot](https://github.com/iammatheuszn/DiscordJS-V14-2FA-Bot) — JavaScript
+- [DiscordJS-V14-Prism-Bot](https://github.com/iammatheuszn/DiscordJS-V14-Prism-Bot) — JavaScript
 <!-- REPOS-PUBLICOS:END -->
 
 Portfólio: [iammatheuszn.vercel.app](https://iammatheuszn.vercel.app)
