@@ -40,7 +40,7 @@ Gosto de deixar o projeto fácil de rodar e de manter. Escopo claro, log, tratam
 - [DiscordJS-V14-2FA-Bot](https://github.com/iammatheuszn/DiscordJS-V14-2FA-Bot) — JavaScript
 - [DiscordJS-V14-Nuke-Bot](https://github.com/iammatheuszn/DiscordJS-V14-Nuke-Bot) — JavaScript
 - [Zunder-Cloner](https://github.com/iammatheuszn/Zunder-Cloner) — JavaScript
-- [Flow-Quest](https://github.com/iammatheuszn/Flow-Quest) — JavaScript
+- [DiscordJS-V14-Flow-Quest-Bot](https://github.com/iammatheuszn/DiscordJS-V14-Flow-Quest-Bot) — JavaScript
 <!-- REPOS-PUBLICOS:END -->
 
 ## Contato
