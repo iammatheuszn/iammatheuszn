@@ -15,7 +15,7 @@ Gosto de deixar o projeto fácil de rodar e de manter. Escopo claro, log, tratam
 
 ## Projetos
 
-- [Flow-Quest](https://github.com/iammatheuszn/Flow-Quest): farm de missões do Discord com painel em Components V2. `Node.js · discord.js`
+- [DiscordJS-V14-Flow-Quest-Bot](https://github.com/iammatheuszn/DiscordJS-V14-Flow-Quest-Bot): farm de missões do Discord com painel em Components V2. `Node.js · discord.js`
 - [DiscordJS-V14-2FA-Bot](https://github.com/iammatheuszn/DiscordJS-V14-2FA-Bot): gera códigos TOTP pelo Discord. `Node.js · discord.js`
 - [Discord-Soundboard-Cloner](https://github.com/iammatheuszn/Discord-Soundboard-Cloner): baixa o soundboard de um servidor e monta um ZIP. `Python`
 - [Discord-Emoji-Sticker-Cloner](https://github.com/iammatheuszn/Discord-Emoji-Sticker-Cloner): baixa emojis e stickers e monta um ZIP. `Python`
