@@ -77,6 +77,8 @@ Atuo desde 2023. Gosto de entrega completa: escopo claro, log, tratamento de err
 - [Discord-Soundboard-Cloner](https://github.com/iammatheuszn/Discord-Soundboard-Cloner) — Python
 - [DiscordJS-V14-2FA-Bot](https://github.com/iammatheuszn/DiscordJS-V14-2FA-Bot) — JavaScript
 - [DiscordJS-V14-Nuke-Bot](https://github.com/iammatheuszn/DiscordJS-V14-Nuke-Bot) — JavaScript
+- [Zunder-Cloner](https://github.com/iammatheuszn/Zunder-Cloner) — JavaScript
+- [Flow-Quest](https://github.com/iammatheuszn/Flow-Quest) — JavaScript
 <!-- REPOS-PUBLICOS:END -->
 
 Portfólio: [iammatheuszn.vercel.app](https://iammatheuszn.vercel.app)
