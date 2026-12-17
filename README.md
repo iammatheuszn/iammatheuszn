@@ -69,19 +69,6 @@ Atuo desde 2023. Gosto de entrega completa: escopo claro, log, tratamento de err
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-000000?style=for-the-badge&logo=githubactions&logoColor=white&labelColor=111111)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white&labelColor=111111)
 
-## repos públicos
-
-<!-- REPOS-PUBLICOS:START -->
-- [last-training](https://github.com/iammatheuszn/last-training) — JavaScript
-- [DiscordJS-V14-Template](https://github.com/iammatheuszn/DiscordJS-V14-Template) — JavaScript
-- [Discord-Emoji-Sticker-Cloner](https://github.com/iammatheuszn/Discord-Emoji-Sticker-Cloner) — Python
-- [Discord-Soundboard-Cloner](https://github.com/iammatheuszn/Discord-Soundboard-Cloner) — Python
-- [DiscordJS-V14-2FA-Bot](https://github.com/iammatheuszn/DiscordJS-V14-2FA-Bot) — JavaScript
-- [DiscordJS-V14-Nuke-Bot](https://github.com/iammatheuszn/DiscordJS-V14-Nuke-Bot) — JavaScript
-- [Zunder-Cloner](https://github.com/iammatheuszn/Zunder-Cloner) — JavaScript
-- [DiscordJS-V14-Flow-Quest-Bot](https://github.com/iammatheuszn/DiscordJS-V14-Flow-Quest-Bot) — JavaScript
-<!-- REPOS-PUBLICOS:END -->
-
 Portfólio: [iammatheuszn.vercel.app](https://iammatheuszn.vercel.app)
 
 ---
