@@ -46,6 +46,7 @@ Atuo desde 2023. Gosto de entrega completa: escopo claro, log, tratamento de err
 
 ![Node.js](https://img.shields.io/badge/Node-000000?style=for-the-badge&logo=node.js&logoColor=white&labelColor=111111)
 ![Python](https://img.shields.io/badge/PY-000000?style=for-the-badge&logo=python&logoColor=white&labelColor=111111)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white&labelColor=111111)
 ![FastAPI](https://img.shields.io/badge/FastAPI-000000?style=for-the-badge&logo=fastapi&logoColor=white&labelColor=111111)
 ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white&labelColor=111111)
 ![MySQL](https://img.shields.io/badge/MySQL-000000?style=for-the-badge&logo=mysql&logoColor=white&labelColor=111111)
